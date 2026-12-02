@@ -1,4 +1,4 @@
-# Lily
+# Lily Productivity
 
 ### ERPNext Enhancement Suite
 
@@ -46,7 +46,7 @@ Other versions have not been certified.
 
 From an existing compatible ERPNext bench:
 
-    bench get-app <Lily repository URL>
+    bench get-app https://github.com/Nuwankcs/lily-productivity.git
     bench --site <site-name> install-app lily
     bench --site <site-name> migrate
     bench build --app lily
