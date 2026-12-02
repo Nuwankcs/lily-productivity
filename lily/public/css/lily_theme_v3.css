@@ -1,0 +1,187 @@
+html[data-lily-theme="enabled"] {
+
+  --lily-page: var(--lily-light-page);
+
+  --lily-card: var(--lily-light-card);
+
+  --lily-section: var(--lily-light-section);
+
+  --lily-heading: var(--lily-light-heading);
+
+  --lily-field: var(--lily-light-field);
+
+  --lily-table-header: var(--lily-light-table-header);
+
+  --lily-table-row: var(--lily-light-table-row);
+
+  --lily-table-border: var(--lily-light-table-border);
+
+  --lily-sidebar: var(--lily-light-sidebar);
+
+  --lily-topbar: var(--lily-light-topbar);
+
+  --lily-primary: var(--lily-light-primary);
+
+  --lily-company: var(--lily-light-company);
+
+}
+
+html[data-lily-theme="enabled"][data-theme="dark"] {
+
+  --lily-page: var(--lily-dark-page);
+
+  --lily-card: var(--lily-dark-card);
+
+  --lily-section: var(--lily-dark-section);
+
+  --lily-heading: var(--lily-dark-heading);
+
+  --lily-field: var(--lily-dark-field);
+
+  --lily-table-header: var(--lily-dark-table-header);
+
+  --lily-table-row: var(--lily-dark-table-row);
+
+  --lily-table-border: var(--lily-dark-table-border);
+
+  --lily-sidebar: var(--lily-dark-sidebar);
+
+  --lily-topbar: var(--lily-dark-topbar);
+
+  --lily-primary: var(--lily-dark-primary);
+
+  --lily-company: var(--lily-dark-company);
+
+}
+
+html[data-lily-theme="enabled"] {
+    --bg-color: var(--lily-page);
+    --card-bg: var(--lily-card);
+    --fg-color: var(--lily-card);
+    --control-bg: var(--lily-field);
+    --desk-sidebar-bg: var(--lily-sidebar);
+    --dock-bg: var(--lily-sidebar);
+    --btn-primary: var(--lily-primary);
+    --table-border-color: var(--lily-table-border);
+}
+
+html[data-lily-theme="enabled"] .form-section.card-section {background-color: var(--lily-section);}
+
+html[data-lily-theme="enabled"] .section-head, html[data-lily-theme="enabled"] .page-title .title-text, html[data-lily-theme="enabled"] .widget-title, html[data-lily-theme="enabled"] .modal-title {color: var(--lily-heading);}
+
+html[data-lily-theme="enabled"] .navbar {background-color: var(--lily-topbar);}
+
+html[data-lily-theme="enabled"] .widget {background-color: var(--lily-card);}
+
+html[data-lily-theme="enabled"] .grid-heading-row, html[data-lily-theme="enabled"] .list-row-head {background-color: var(--lily-table-header);}
+
+html[data-lily-theme="enabled"] .datatable {--dt-header-cell-bg: var(--lily-table-header);--dt-cell-bg: var(--lily-table-row);--dt-border-color: var(--lily-table-border);}
+
+html[data-lily-theme="enabled"] .company-name {color: var(--lily-company);}
+
+/* Native Frappe surface integration */
+html[data-lily-theme="enabled"] {
+    --navbar-bg: var(--lily-topbar);
+    --surface-sidebar: var(--lily-sidebar);
+}
+
+html[data-lily-theme="enabled"]
+.lily-universal-toolbar {
+    background-color: var(--lily-topbar);
+}
+
+html[data-lily-theme="enabled"]
+.lily-toolbar-button:not(:disabled) {
+    color: var(--lily-heading);
+}
+
+
+/* Lily theme surfaces — native validation remains untouched. */
+
+html[data-lily-theme="enabled"] .page-head {
+    background-color: var(--lily-topbar);
+}
+
+html[data-lily-theme="enabled"] .page-form {
+    background-color: var(--lily-card);
+}
+
+html[data-lily-theme="enabled"] .desk-sidebar {
+    --desk-sidebar-bg: var(--lily-sidebar);
+}
+
+html[data-lily-theme="enabled"] .desk-dock {
+    --dock-bg: var(--lily-sidebar);
+}
+
+html[data-lily-theme="enabled"] .modal-content {
+    background-color: var(--lily-card);
+}
+
+html[data-lily-theme="enabled"] .grid-body {
+    --fg-color: var(--lily-table-row);
+    --card-bg: var(--lily-table-row);
+}
+
+/* Do not override native error borders, focus rings,
+   field validation, selected rows or status indicators. */
+
+
+/* Lily professional surface refinement */
+
+html[data-lily-theme="enabled"] .form-layout {
+    background-color: var(--lily-card);
+}
+
+html[data-lily-theme="enabled"] .form-section.card-section {
+    background-color: var(--lily-card);
+    border-bottom-color: var(--lily-table-border);
+}
+
+html[data-lily-theme="enabled"]
+.form-section .section-head {
+    background-color: var(--lily-section);
+    color: var(--lily-heading);
+    border-inline-start: 3px solid var(--lily-primary);
+    border-radius: 4px;
+    padding: 9px 12px;
+    font-weight: 600;
+}
+
+html[data-lily-theme="enabled"] .form-section {
+    --control-bg: var(--lily-field);
+}
+
+html[data-lily-theme="enabled"] .grid-heading-row,
+html[data-lily-theme="enabled"] .grid-heading-row .grid-row,
+html[data-lily-theme="enabled"] .grid-heading-row .data-row {
+    background-color: var(--lily-table-header);
+}
+
+html[data-lily-theme="enabled"] .grid-heading-row {
+    color: var(--lily-heading);
+    font-weight: 600;
+}
+
+html[data-lily-theme="enabled"] .page-head {
+    background-color: var(--lily-topbar);
+}
+
+/* Native mandatory, error, focus and selection
+   styles are deliberately not overridden. */
+
+
+
+/* Optional full-width document section headings */
+
+html[data-lily-theme="enabled"][data-lily-full-width-headings="enabled"]
+.form-section.card-section .section-head {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box;
+    margin-inline: 0;
+    align-self: stretch;
+    border-radius: 0;
+}
+
+/* Native collapse, validation and focus remain unchanged. */

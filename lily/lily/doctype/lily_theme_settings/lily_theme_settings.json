@@ -1,0 +1,255 @@
+{
+  "doctype": "DocType",
+  "name": "Lily Theme Settings",
+  "module": "Lily",
+  "issingle": 1,
+  "custom": 0,
+  "track_changes": 1,
+  "field_order": [
+    "enabled",
+    "full_width_headings",
+    "toolbar_enabled",
+    "payment_voucher_enabled",
+    "theme_section",
+    "light_section_title",
+    "light_page",
+    "light_card",
+    "light_section",
+    "light_heading",
+    "light_field",
+    "light_table_header",
+    "light_table_row",
+    "light_table_border",
+    "light_sidebar",
+    "light_topbar",
+    "light_primary",
+    "light_company",
+    "theme_column",
+    "dark_section_title",
+    "dark_page",
+    "dark_card",
+    "dark_section",
+    "dark_heading",
+    "dark_field",
+    "dark_table_header",
+    "dark_table_row",
+    "dark_table_border",
+    "dark_sidebar",
+    "dark_topbar",
+    "dark_primary",
+    "dark_company",
+    "lily_about_section",
+    "lily_about"
+  ],
+  "fields": [
+    {
+      "fieldname": "enabled",
+      "fieldtype": "Check",
+      "label": "Enable Lily Theme",
+      "default": "0"
+    },
+    {
+      "fieldname": "full_width_headings",
+      "fieldtype": "Check",
+      "label": "Full-Width Section Headings",
+      "default": "1",
+      "description": "Extend expanded and collapsed section headings across the full document width."
+    },
+    {
+      "fieldname": "toolbar_enabled",
+      "fieldtype": "Check",
+      "label": "Enable Lily Toolbar",
+      "default": "1",
+      "hidden": 1
+    },
+    {
+      "fieldname": "payment_voucher_enabled",
+      "fieldtype": "Check",
+      "label": "Enable Direct Payment Voucher",
+      "default": "1",
+      "description": "Allow new direct payment vouchers and submission. Existing accounting records remain accessible.",
+      "hidden": 1
+    },
+    {
+      "fieldname": "theme_section",
+      "fieldtype": "Section Break",
+      "label": "Theme Colors"
+    },
+    {
+      "fieldname": "light_section_title",
+      "fieldtype": "Heading",
+      "label": "Light Mode"
+    },
+    {
+      "fieldname": "light_page",
+      "fieldtype": "Color",
+      "label": "Page Background",
+      "default": "#F5F7FA"
+    },
+    {
+      "fieldname": "light_card",
+      "fieldtype": "Color",
+      "label": "Cards and Dashboards",
+      "default": "#FFFFFF"
+    },
+    {
+      "fieldname": "light_section",
+      "fieldtype": "Color",
+      "label": "Form Sections",
+      "default": "#F0F5FB"
+    },
+    {
+      "fieldname": "light_heading",
+      "fieldtype": "Color",
+      "label": "Headings",
+      "default": "#163B65"
+    },
+    {
+      "fieldname": "light_field",
+      "fieldtype": "Color",
+      "label": "Input Fields",
+      "default": "#F1F4F8"
+    },
+    {
+      "fieldname": "light_table_header",
+      "fieldtype": "Color",
+      "label": "Table Headers",
+      "default": "#E1EAF5"
+    },
+    {
+      "fieldname": "light_table_row",
+      "fieldtype": "Color",
+      "label": "Table Rows",
+      "default": "#FFFFFF"
+    },
+    {
+      "fieldname": "light_table_border",
+      "fieldtype": "Color",
+      "label": "Table Borders",
+      "default": "#D5DEE9"
+    },
+    {
+      "fieldname": "light_sidebar",
+      "fieldtype": "Color",
+      "label": "Sidebar",
+      "default": "#EAF0F7"
+    },
+    {
+      "fieldname": "light_topbar",
+      "fieldtype": "Color",
+      "label": "Top Bar",
+      "default": "#FFFFFF"
+    },
+    {
+      "fieldname": "light_primary",
+      "fieldtype": "Color",
+      "label": "Primary Buttons",
+      "default": "#2563EB"
+    },
+    {
+      "fieldname": "light_company",
+      "fieldtype": "Color",
+      "label": "Company Name",
+      "default": "#1565C0"
+    },
+    {
+      "fieldname": "theme_column",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "dark_section_title",
+      "fieldtype": "Heading",
+      "label": "Dark Mode"
+    },
+    {
+      "fieldname": "dark_page",
+      "fieldtype": "Color",
+      "label": "Page Background",
+      "default": "#111827"
+    },
+    {
+      "fieldname": "dark_card",
+      "fieldtype": "Color",
+      "label": "Cards and Dashboards",
+      "default": "#1F2937"
+    },
+    {
+      "fieldname": "dark_section",
+      "fieldtype": "Color",
+      "label": "Form Sections",
+      "default": "#202C3D"
+    },
+    {
+      "fieldname": "dark_heading",
+      "fieldtype": "Color",
+      "label": "Headings",
+      "default": "#B9D6FF"
+    },
+    {
+      "fieldname": "dark_field",
+      "fieldtype": "Color",
+      "label": "Input Fields",
+      "default": "#283548"
+    },
+    {
+      "fieldname": "dark_table_header",
+      "fieldtype": "Color",
+      "label": "Table Headers",
+      "default": "#283D56"
+    },
+    {
+      "fieldname": "dark_table_row",
+      "fieldtype": "Color",
+      "label": "Table Rows",
+      "default": "#1F2937"
+    },
+    {
+      "fieldname": "dark_table_border",
+      "fieldtype": "Color",
+      "label": "Table Borders",
+      "default": "#39485B"
+    },
+    {
+      "fieldname": "dark_sidebar",
+      "fieldtype": "Color",
+      "label": "Sidebar",
+      "default": "#172131"
+    },
+    {
+      "fieldname": "dark_topbar",
+      "fieldtype": "Color",
+      "label": "Top Bar",
+      "default": "#172131"
+    },
+    {
+      "fieldname": "dark_primary",
+      "fieldtype": "Color",
+      "label": "Primary Buttons",
+      "default": "#2563EB"
+    },
+    {
+      "fieldname": "dark_company",
+      "fieldtype": "Color",
+      "label": "Company Name",
+      "default": "#60A5FA"
+    },
+    {
+      "fieldname": "lily_about_section",
+      "fieldtype": "Section Break",
+      "label": "About Lily"
+    },
+    {
+      "fieldname": "lily_about",
+      "fieldtype": "HTML",
+      "options": "\n<div style=\"padding:16px;display:flex;\n            align-items:center;gap:20px\">\n    <img src=\"/assets/lily/images/lily_flower.png\"\n         alt=\"Lily\" width=\"70\">\n    <div>\n        <h3>Lily</h3>\n        <p>ERPNext Theme, Toolbar and Payment Voucher</p>\n        <p><b>Developer:</b> H Amila Nuwan Fernando<br>\n        <b>Publisher:</b> Liliyan Solutions<br>\n        <b>Email:</b> info@liliyansolutions.com<br>\n        <b>Website:</b> liliyansolutions.com<br>\n        <b>License:</b> MIT</p>\n    </div>\n</div>\n"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}

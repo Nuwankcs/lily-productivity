@@ -1,0 +1,14 @@
+{
+  "doctype": "Page",
+  "name": "lily-home",
+  "page_name": "lily-home",
+  "title": "Lily Home",
+  "module": "Lily",
+  "standard": "Yes",
+  "system_page": 0,
+  "roles": [
+    {
+      "role": "System Manager"
+    }
+  ]
+}

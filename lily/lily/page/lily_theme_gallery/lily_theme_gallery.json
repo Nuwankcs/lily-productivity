@@ -1,0 +1,14 @@
+{
+  "doctype": "Page",
+  "name": "lily-theme-gallery",
+  "page_name": "lily-theme-gallery",
+  "title": "Lily Theme Gallery",
+  "module": "Lily",
+  "standard": "Yes",
+  "system_page": 0,
+  "roles": [
+    {
+      "role": "System Manager"
+    }
+  ]
+}

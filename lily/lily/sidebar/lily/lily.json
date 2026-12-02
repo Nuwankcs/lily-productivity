@@ -1,0 +1,55 @@
+{
+  "doctype": "Sidebar",
+  "name": "Lily",
+  "module": "Lily",
+  "items": [
+    {
+      "type": "Link",
+      "label": "Home",
+      "link_type": "Page",
+      "link_to": "lily-home",
+      "icon": "home",
+      "child": 0,
+      "indent": 0,
+      "collapsible": 0,
+      "open_in_new_tab": 0
+    },
+    {
+      "type": "Link",
+      "label": "Theme Gallery",
+      "link_type": "Page",
+      "link_to": "lily-theme-gallery",
+      "icon": "palette",
+      "child": 0,
+      "indent": 0,
+      "collapsible": 0,
+      "open_in_new_tab": 0
+    },
+    {
+      "type": "Link",
+      "label": "Advanced Theme Settings",
+      "link_type": "DocType",
+      "link_to": "Lily Theme Settings",
+      "icon": "settings",
+      "child": 0,
+      "indent": 0,
+      "collapsible": 0,
+      "open_in_new_tab": 0
+    },
+    {
+      "type": "Link",
+      "label": "Direct Payment Voucher",
+      "link_type": "DocType",
+      "link_to": "Lily Direct Payment",
+      "icon": "banknote",
+      "child": 0,
+      "indent": 0,
+      "collapsible": 0,
+      "open_in_new_tab": 0
+    }
+  ],
+  "title": "Lily",
+  "app": "lily",
+  "standard": 1,
+  "header_icon": "settings"
+}
