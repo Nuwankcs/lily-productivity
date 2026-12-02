@@ -1325,6 +1325,33 @@
                 `;
             }
 
+
+            if (["FIND", "GS"].includes(action[2])) {
+                button.classList.remove("lily-toolbar-fallback");
+
+                const detail = action[2] === "FIND"
+                    ? `<path d="M15.5 3.5h6.5M15.5 7h6.5M15.5 10.5h6.5"/>`
+                    : `<g stroke-width="1.15">
+                        <circle cx="19.1" cy="6.2" r="4.3"/>
+                        <ellipse cx="19.1" cy="6.2" rx="2" ry="4.3"/>
+                        <path d="M14.8 6.2h8.6"/>
+                       </g>`;
+
+                button.innerHTML = `
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.65"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+                        <circle cx="8.5" cy="10" r="6"/>
+                        <path d="M13 14.5L20 21.5"/>
+                        ${detail}
+                    </svg>
+                `;
+            }
+
             button.addEventListener("click", () => {
                 try {
                     // Recheck the live native action at click time.
