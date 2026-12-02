@@ -84,3 +84,68 @@ Liliyan Solutions
 Website: https://liliyansolutions.com
 
 Email: info@liliyansolutions.com
+
+## Data safety, backup and uninstallation
+
+Lily Direct Payment Voucher posts native ERPNext Journal
+Entries. Accounting records are maintained by ERPNext.
+
+### Disabling Lily
+
+Individual features can be disabled through Lily Theme
+Settings without deleting historical payment vouchers.
+
+### Backup and restoration
+
+Before upgrading or uninstalling, create a complete native
+Frappe backup including public and private files.
+
+    bench --site YOUR_SITE backup --with-files
+
+Securely retain the site configuration, encryption key,
+database backup, file archives and compatible app versions.
+
+For full recovery, make the compatible Lily source code
+available on the destination bench before restoring and
+migrating a database that includes Lily.
+
+Do not restore a Lily-dependent database into an environment
+without Lily and assume migration will succeed.
+
+### Permanent uninstallation
+
+Normal uninstallation is blocked if any draft, submitted
+or cancelled Lily payment vouchers exist.
+
+Before permanently removing Lily:
+
+1. Stop new payment voucher activity.
+2. Create and verify a complete backup.
+3. Archive historical vouchers, expense allocations,
+   supporting attachments and linked Journal Entry references.
+4. Retain a recoverable copy of the original database.
+5. Verify accounting balances and obtain administrator approval.
+
+Only after completing these steps may an authorized
+administrator deliberately bypass the uninstall safeguard:
+
+    LILY_CONFIRM_ARCHIVED_UNINSTALL=1 bench --site YOUR_SITE uninstall-app lily
+
+This override does not itself create or verify the archive.
+
+Uninstallation permanently removes Lily's own documents.
+Native Journal Entries and General Ledger records are
+retained in the tested environment.
+
+Create a fresh backup after successful uninstallation
+if migrating to an ERPNext-only environment.
+
+### Verified compatibility
+
+Clean installation, payment posting, cancellation,
+database restoration, uninstall protection, accounting
+preservation and navigation cleanup have been tested on
+Frappe and ERPNext v16.61.0.
+
+Independent deployment and other versions require
+additional verification.

@@ -101,8 +101,8 @@ required_apps = ["erpnext"]
 # Uninstallation
 # ------------
 
-# before_uninstall = "lily.uninstall.before_uninstall"
-# after_uninstall = "lily.uninstall.after_uninstall"
+before_uninstall = "lily.uninstall.before_uninstall"
+after_uninstall = "lily.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
